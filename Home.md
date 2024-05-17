@@ -1,4 +1,6 @@
 Welcome to the JECRC-NAVIGATOR wiki!
-![]("C:\Users\hp\Downloads\IMG-20240517-WA0003.jpg")
-
+![IMG-20240517-WA0003](https://github.com/ij15/JECRC-NAVIGATOR/assets/115345316/14608a89-c063-4f18-94c2-663f81fd5295)
+![IMG-20240517-WA0002](https://github.com/ij15/JECRC-NAVIGATOR/assets/115345316/a455aa33-9b3d-4732-8c08-eae7c57ea0f0)
+![IMG-20240517-WA0004](https://github.com/ij15/JECRC-NAVIGATOR/assets/115345316/d2ce3fc9-5a5f-4f5f-a121-266b5d464831)
+![IMG-20240517-WA0001](https://github.com/ij15/JECRC-NAVIGATOR/assets/115345316/9a0d3ff5-8f28-4a3c-9803-6f6393ed6aea)
 
